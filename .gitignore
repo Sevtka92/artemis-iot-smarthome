@@ -1,0 +1,36 @@
+# PlatformIO i artefakty kompilacji
+.pio/
+.pioenvs/
+.piolibdeps/
+.cache/
+.dummy/
+compile_commands.json
+*.bin
+*.elf
+*.o
+*.map
+
+# Konfiguracja lokalna IDE
+.vscode/
+
+# Poświadczenia Wi-Fi, certyfikaty X.509 oraz klucze prywatne AWS IoT (mTLS)
+shared_libs/wifi_config/wifi_mqtt_config.h
+shared_libs/wifi_config/aws_iot_credentials.h
+wifi_mqtt_config.h
+aws_iot_credentials.h
+secrets/
+*.env
+*.pem
+*.crt
+*.key
+*.der
+*.p12
+
+# Skrypty lokalne i katalogi pomocnicze
+*.bat
+_dev_map/
+Komentarze/
+
+# Pliki systemowe
+Thumbs.db
+.DS_Store
